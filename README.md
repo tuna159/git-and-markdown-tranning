@@ -8,7 +8,7 @@ Repo nay dung de demo nhanh ve Git va Markdown.
 - Biet cac lenh Git co ban: `status`, `add`, `commit`, `log`, `push`.
 - Viet tai lieu bang Markdown voi heading, list, table, code block va link.
 - Thuc hanh mot workflow nho tu sua file den commit.
-
+11
 ## Noi dung
 
 | File | Noi dung |
