@@ -5,7 +5,7 @@ Git la cong cu quan ly phien ban. No giup minh theo doi lich su thay doi cua cod
 ## 1. Repository
 
 Repository, hay repo, la thu muc du an duoc Git theo doi.
-
+123
 ```bash
 git init
 ```
