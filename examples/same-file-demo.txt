@@ -1,0 +1,4 @@
+Day la noi dung demo cua branch text-sai-gon.
+
+Ten file van giong het cac branch khac,
+nhung dong text nay chi xuat hien khi ban checkout branch text-sai-gon.
