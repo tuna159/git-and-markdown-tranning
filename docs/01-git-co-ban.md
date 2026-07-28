@@ -11,6 +11,7 @@ git init
 ```
 
 Lenh tren bien thu muc hien tai thanh mot Git repository.
+hom nay la thu 3
 
 ## 2. Working Directory, Staging Area, Repository
 
