@@ -15,4 +15,4 @@ Tài liệu này được sử dụng để quản lý Requirement của dự á
 
 ## User Requirement
 
-Người dùng có thể xem và phê duyệt tài liệu của dự án.
+Người dùng có thể tạo và phê duyệt tài liệu của dự án.
