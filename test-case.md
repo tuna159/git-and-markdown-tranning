@@ -21,4 +21,4 @@ Test Case được quản lý bằng Git để các thành viên có thể cùng
 
 ## Test Case
 
-Kiểm tra người dùng có thể chỉnh sửa tài liệu thành công.
+Kiểm tra người dùng có thể tạo tài liệu mới khi có đầy đủ thông tin.
