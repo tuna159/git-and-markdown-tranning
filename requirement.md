@@ -12,3 +12,7 @@ Hệ thống hỗ trợ người dùng quản lý tài liệu của dự án.
 ## Notes
 
 Tài liệu này được sử dụng để quản lý Requirement của dự án.
+
+## User Requirement
+
+Người dùng có thể xem và phê duyệt tài liệu của dự án.
